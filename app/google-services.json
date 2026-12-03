@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624984995980",
+    "project_id": "smart-dairy-farm-d343b",
+    "storage_bucket": "smart-dairy-farm-d343b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624984995980:android:f91c3cc385d55f8112a3a9",
+        "android_client_info": {
+          "package_name": "com.aistudio.smartdairyfarm.k7m2xp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXxahQ2qq8lJ8a_ufC9UUmsOWqjLgii3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
